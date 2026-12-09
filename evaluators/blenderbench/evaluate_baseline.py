@@ -21,7 +21,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from openai import OpenAI
 
 sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-from utils._api_keys import OPENAI_API_KEY
+from utils.common import build_client
 
 # Task instance counts for different task types
 TASK_INSTANCE_COUNT_DICT = {
@@ -31,6 +31,7 @@ TASK_INSTANCE_COUNT_DICT = {
 }
 
 # Global CLIP model/processor to share across threads
+CLIP_DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 GLOBAL_CLIP_MODEL = None
 GLOBAL_CLIP_PROCESSOR = None
 
@@ -77,7 +78,7 @@ def ensure_clip_loaded():
     """
     global GLOBAL_CLIP_MODEL, GLOBAL_CLIP_PROCESSOR
     if GLOBAL_CLIP_MODEL is None or GLOBAL_CLIP_PROCESSOR is None:
-        GLOBAL_CLIP_MODEL = CLIPModel.from_pretrained("openai/clip-vit-base-patch32")
+        GLOBAL_CLIP_MODEL = CLIPModel.from_pretrained("openai/clip-vit-base-patch32").to(CLIP_DEVICE).eval()
         GLOBAL_CLIP_PROCESSOR = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch32")
 
 
@@ -100,7 +101,7 @@ def clip_similarity(image1, image2):
 
     # Preprocess the images
     images = [image1, image2]
-    inputs = GLOBAL_CLIP_PROCESSOR(images=images, return_tensors="pt")
+    inputs = GLOBAL_CLIP_PROCESSOR(images=images, return_tensors="pt").to(CLIP_DEVICE)
 
     # Compute the features for the images
     with torch.no_grad():
@@ -167,7 +168,7 @@ def evaluate_image_with_gpt(image_path: str, target_image_path: str, task_descri
         dict: Evaluation result with score and justification
     """
     if client is None:
-        client = OpenAI(api_key=OPENAI_API_KEY)
+        client = build_client(model_name)
     
     try:
         # Encode image
@@ -204,7 +205,9 @@ def evaluate_image_with_gpt(image_path: str, target_image_path: str, task_descri
             score, justification = response_text.split(".", 1)
             score = float(score.strip())
         except (ValueError, AttributeError):
-            score, justification = 0.0, response_text
+            m = re.search(r"(\d+(?:\.\d+)?)", response_text)
+            score = float(m.group(1)) if m else 0.0
+            justification = response_text
 
         return {
             "score": score,
@@ -298,12 +301,12 @@ def process_task_instance_ref_free(data_dir: str, task_dir: str, model_name: str
     # For level1, try style1.png first, then _style1.png
     # For other levels, use visprompt1.png
     if 'level1' in task_dir:
-        target_image_name = 'style1.png'
+        # mirror ref_free_eval.py: level-1 (camera) tasks are judged against the goal render itself
+        target_image_name = 'render1.png'
         target_image_path = os.path.join(gt_renders_dir, target_image_name)
-        # Check for _style1.png (with underscore) as fallback
-        if not os.path.exists(target_image_path):
-            target_image_name = '_style1.png'
-            target_image_path = os.path.join(gt_renders_dir, target_image_name)
+        for alt in ('style1.png', '_style1.png'):
+            if not os.path.exists(target_image_path):
+                target_image_path = os.path.join(gt_renders_dir, alt)
     else:
         target_image_name = 'visprompt1.png'
         target_image_path = os.path.join(gt_renders_dir, target_image_name)
@@ -433,7 +436,7 @@ def main() -> None:
     # Initialize OpenAI client if needed
     client = None
     if args.eval_type in ['ref_free', 'both']:
-        client = OpenAI(api_key=OPENAI_API_KEY)
+        client = build_client(args.gpt_model)
     
     # Ensure CLIP is loaded if needed
     if args.eval_type in ['ref_based', 'both']:

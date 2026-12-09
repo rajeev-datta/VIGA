@@ -27,6 +27,8 @@ if __name__ == "__main__":
 
     # Set the rendering device to GPU
     bpy.context.scene.cycles.device = 'GPU'
+    bpy.context.scene.render.threads_mode = 'FIXED'
+    bpy.context.scene.render.threads = 8
 
     # Setting up rendering resolution
     bpy.context.scene.render.resolution_x = 512

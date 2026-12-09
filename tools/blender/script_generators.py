@@ -115,6 +115,16 @@ render_dir = os.environ.get("RENDER_DIR", "/tmp")
 
 # Basic render settings
 bpy.context.scene.render.engine = 'CYCLES'
+# VIGA-local: render diagnostic views on the GPU with a bounded sample count and thread budget
+_prefs = bpy.context.preferences.addons['cycles'].preferences
+_prefs.compute_device_type = 'CUDA'
+_prefs.get_devices()
+for _d in _prefs.devices:
+    _d.use = (_d.type == 'CUDA')
+bpy.context.scene.cycles.device = 'GPU'
+bpy.context.scene.cycles.samples = min(bpy.context.scene.cycles.samples, 256)
+bpy.context.scene.render.threads_mode = 'FIXED'
+bpy.context.scene.render.threads = 8
 bpy.context.scene.render.image_settings.file_format = 'PNG'
 bpy.context.scene.render.resolution_x = 512
 bpy.context.scene.render.resolution_y = 512
@@ -183,6 +193,16 @@ constraint.up_axis = 'UP_Y'
 # Render after focus
 render_dir = os.environ.get("RENDER_DIR", "/tmp")
 bpy.context.scene.render.engine = 'CYCLES'
+# VIGA-local: render diagnostic views on the GPU with a bounded sample count and thread budget
+_prefs = bpy.context.preferences.addons['cycles'].preferences
+_prefs.compute_device_type = 'CUDA'
+_prefs.get_devices()
+for _d in _prefs.devices:
+    _d.use = (_d.type == 'CUDA')
+bpy.context.scene.cycles.device = 'GPU'
+bpy.context.scene.cycles.samples = min(bpy.context.scene.cycles.samples, 256)
+bpy.context.scene.render.threads_mode = 'FIXED'
+bpy.context.scene.render.threads = 8
 bpy.context.scene.render.image_settings.file_format = 'PNG'
 bpy.context.scene.render.resolution_x = 512
 bpy.context.scene.render.resolution_y = 512
@@ -245,6 +265,16 @@ camera.rotation_euler = {rotation_euler}
 # Render after setting camera
 render_dir = os.environ.get("RENDER_DIR", "/tmp")
 bpy.context.scene.render.engine = 'CYCLES'
+# VIGA-local: render diagnostic views on the GPU with a bounded sample count and thread budget
+_prefs = bpy.context.preferences.addons['cycles'].preferences
+_prefs.compute_device_type = 'CUDA'
+_prefs.get_devices()
+for _d in _prefs.devices:
+    _d.use = (_d.type == 'CUDA')
+bpy.context.scene.cycles.device = 'GPU'
+bpy.context.scene.cycles.samples = min(bpy.context.scene.cycles.samples, 256)
+bpy.context.scene.render.threads_mode = 'FIXED'
+bpy.context.scene.render.threads = 8
 bpy.context.scene.render.image_settings.file_format = 'PNG'
 bpy.context.scene.render.resolution_x = 512
 bpy.context.scene.render.resolution_y = 512
@@ -296,6 +326,16 @@ for obj in bpy.data.objects:
 # Render after visibility update
 render_dir = os.environ.get("RENDER_DIR", "/tmp")
 bpy.context.scene.render.engine = 'CYCLES'
+# VIGA-local: render diagnostic views on the GPU with a bounded sample count and thread budget
+_prefs = bpy.context.preferences.addons['cycles'].preferences
+_prefs.compute_device_type = 'CUDA'
+_prefs.get_devices()
+for _d in _prefs.devices:
+    _d.use = (_d.type == 'CUDA')
+bpy.context.scene.cycles.device = 'GPU'
+bpy.context.scene.cycles.samples = min(bpy.context.scene.cycles.samples, 256)
+bpy.context.scene.render.threads_mode = 'FIXED'
+bpy.context.scene.render.threads = 8
 bpy.context.scene.render.image_settings.file_format = 'PNG'
 bpy.context.scene.render.resolution_x = 512
 bpy.context.scene.render.resolution_y = 512
@@ -360,6 +400,16 @@ camera.matrix_world.translation = new_pos
 # Render after moving
 render_dir = os.environ.get("RENDER_DIR", "/tmp")
 bpy.context.scene.render.engine = 'CYCLES'
+# VIGA-local: render diagnostic views on the GPU with a bounded sample count and thread budget
+_prefs = bpy.context.preferences.addons['cycles'].preferences
+_prefs.compute_device_type = 'CUDA'
+_prefs.get_devices()
+for _d in _prefs.devices:
+    _d.use = (_d.type == 'CUDA')
+bpy.context.scene.cycles.device = 'GPU'
+bpy.context.scene.cycles.samples = min(bpy.context.scene.cycles.samples, 256)
+bpy.context.scene.render.threads_mode = 'FIXED'
+bpy.context.scene.render.threads = 8
 bpy.context.scene.render.image_settings.file_format = 'PNG'
 bpy.context.scene.render.resolution_x = 512
 bpy.context.scene.render.resolution_y = 512
@@ -405,6 +455,16 @@ scene.frame_set(target_frame)
 # Render after frame change
 render_dir = os.environ.get("RENDER_DIR", "/tmp")
 bpy.context.scene.render.engine = 'CYCLES'
+# VIGA-local: render diagnostic views on the GPU with a bounded sample count and thread budget
+_prefs = bpy.context.preferences.addons['cycles'].preferences
+_prefs.compute_device_type = 'CUDA'
+_prefs.get_devices()
+for _d in _prefs.devices:
+    _d.use = (_d.type == 'CUDA')
+bpy.context.scene.cycles.device = 'GPU'
+bpy.context.scene.cycles.samples = min(bpy.context.scene.cycles.samples, 256)
+bpy.context.scene.render.threads_mode = 'FIXED'
+bpy.context.scene.render.threads = 8
 bpy.context.scene.render.image_settings.file_format = 'PNG'
 bpy.context.scene.render.resolution_x = 512
 bpy.context.scene.render.resolution_y = 512
@@ -517,6 +577,16 @@ for i, pos in enumerate(camera_positions):
     camera.rotation_euler = direction.to_track_quat('-Z', 'Y').to_euler()
     # Render per viewpoint
     bpy.context.scene.render.engine = 'CYCLES'
+    # VIGA-local: render diagnostic views on the GPU with a bounded sample count and thread budget
+    _prefs = bpy.context.preferences.addons['cycles'].preferences
+    _prefs.compute_device_type = 'CUDA'
+    _prefs.get_devices()
+    for _d in _prefs.devices:
+        _d.use = (_d.type == 'CUDA')
+    bpy.context.scene.cycles.device = 'GPU'
+    bpy.context.scene.cycles.samples = min(bpy.context.scene.cycles.samples, 256)
+    bpy.context.scene.render.threads_mode = 'FIXED'
+    bpy.context.scene.render.threads = 8
     bpy.context.scene.render.image_settings.file_format = 'PNG'
     bpy.context.scene.render.resolution_x = 512
     bpy.context.scene.render.resolution_y = 512

@@ -26,6 +26,7 @@ TASK_INSTANCE_COUNT_DICT = {
 }
 
 # Global CLIP model/processor to share across threads
+CLIP_DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 GLOBAL_CLIP_MODEL = None
 GLOBAL_CLIP_PROCESSOR = None
 
@@ -36,7 +37,7 @@ def ensure_clip_loaded():
     """
     global GLOBAL_CLIP_MODEL, GLOBAL_CLIP_PROCESSOR
     if GLOBAL_CLIP_MODEL is None or GLOBAL_CLIP_PROCESSOR is None:
-        GLOBAL_CLIP_MODEL = CLIPModel.from_pretrained("openai/clip-vit-base-patch32")
+        GLOBAL_CLIP_MODEL = CLIPModel.from_pretrained("openai/clip-vit-base-patch32").to(CLIP_DEVICE).eval()
         GLOBAL_CLIP_PROCESSOR = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch32")
 
 
@@ -59,7 +60,7 @@ def clip_similarity(image1, image2):
 
     # Preprocess the images
     images = [image1, image2]
-    inputs = GLOBAL_CLIP_PROCESSOR(images=images, return_tensors="pt")
+    inputs = GLOBAL_CLIP_PROCESSOR(images=images, return_tensors="pt").to(CLIP_DEVICE)
 
     # Compute the features for the images
     with torch.no_grad():
@@ -234,6 +235,7 @@ def main() -> None:
 
         n_clip_scores = []
         pl_scores = []
+        instance_details = {}
 
         # Run per-instance processing in parallel threads
         max_workers = min(8, (os.cpu_count() or 4))
@@ -249,6 +251,7 @@ def main() -> None:
                     if n_clip is not None and pl is not None:
                         n_clip_scores.append(n_clip)
                         pl_scores.append(pl)
+                        instance_details[task_dir] = {'n_clip': n_clip, 'pl': pl}
                         print(f"    {task_dir}: n_clip={n_clip:.4f}, pl={pl:.4f}")
                     else:
                         print(f"    {task_dir}: No valid scores")
@@ -260,7 +263,8 @@ def main() -> None:
             scores_across_tasks[task_type] = {
                 'avg_n_clip': sum(n_clip_scores) / len(n_clip_scores),
                 'avg_pl': sum(pl_scores) / len(pl_scores),
-                'num_instances': len(n_clip_scores)
+                'num_instances': len(n_clip_scores),
+                'instance_details': instance_details
             }
 
             print(f"  Task {task_type} overall scores:")

@@ -200,7 +200,6 @@ def run_blenderbench_task(task_config: Dict, args: argparse.Namespace) -> Tuple[
         sys.executable, "main.py",
         "--mode", "blenderstudio",
         "--model", args.model,
-        "--api-key", get_model_info(args.model)["api_key"],
         "--api-base-url", get_model_info(args.model)["base_url"],
         "--max-rounds", str(args.max_rounds),
         "--memory-length", str(args.memory_length),
@@ -227,10 +226,12 @@ def run_blenderbench_task(task_config: Dict, args: argparse.Namespace) -> Tuple[
         cmd.append("--no-tools")
     
     print(f"Command: {' '.join(cmd)}")
+    env = os.environ.copy()
+    env["OPENAI_API_KEY"] = get_model_info(args.model)["api_key"]  # main.py reads --api-key from this env var; keep it off argv
     
     try:
         # Run the command
-        result = subprocess.run(cmd)  # no timeout
+        result = subprocess.run(cmd, env=env)  # no timeout
         print(f"Task completed successfully: {task_name}")
         return (task_name, True, "")
     except subprocess.CalledProcessError as e:

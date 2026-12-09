@@ -40,19 +40,46 @@ def get_model_response(client: OpenAI, chat_args: Dict, num_candidates: int) -> 
     # repeat multiple time to avoid network errors
     # select the best candidate from the responses
     candidate_responses = []
+    effort = os.environ.get("VIGA_REASONING_EFFORT")
+    if effort and "reasoning_effort" not in chat_args and any(k in chat_args.get("model", "").lower() for k in ("gemini", "gpt")):
+        chat_args = {**chat_args, "reasoning_effort": effort}
     for idx in range(num_candidates):
-        max_retries = 1
+        max_retries = 6
+        wait = 10
+        args = dict(chat_args)
         while max_retries > 0:
             try:
-                response = client.chat.completions.create(**chat_args)
+                response = client.chat.completions.create(**args)
+                choice = response.choices[0]
+                if (choice.finish_reason == "length" and not choice.message.content and not choice.message.tool_calls
+                        and args.get("reasoning_effort") in EFFORT_LADDER):
+                    # Thinking consumed the whole output budget: step the reasoning effort down and retry.
+                    lower = EFFORT_LADDER[args["reasoning_effort"]]
+                    print(f"Empty response (finish_reason=length, usage={response.usage}); retrying with reasoning_effort={lower}")
+                    args["reasoning_effort"] = lower
+                    max_retries -= 1
+                    continue
                 candidate_responses.append(response)
                 break
             except Exception as e:
                 max_retries -= 1
-                time.sleep(10)
+                print(f"Model request failed ({max_retries} retries left): {e}")
+                time.sleep(wait)
+                wait = min(wait * 2, 120)
     if len(candidate_responses) == 0:
         raise Exception("Failed to get model response")
     return candidate_responses
+
+# When thinking exhausts the output budget, retry with the next lower effort.
+EFFORT_LADDER = {"xhigh": "high", "high": "medium", "medium": "low", "low": "minimal"}
+
+
+def extra_chat_args(model_name: str) -> Dict[str, Any]:
+    """Optional chat-completion kwargs from the environment (e.g. VIGA_REASONING_EFFORT=high)."""
+    effort = os.environ.get("VIGA_REASONING_EFFORT")
+    if effort and any(k in model_name.lower() for k in ("gemini", "gpt")):
+        return {"reasoning_effort": effort}
+    return {}
 
 def build_client(model_name: str) -> OpenAI:
     """Build an OpenAI client for the specified model."""

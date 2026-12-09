@@ -6,6 +6,7 @@ Loads BlenderGym dataset and runs the dual-agent system for 3D scene generation.
 import os
 import sys
 import time
+import json
 import argparse
 from pathlib import Path
 from typing import List, Dict, Optional, Tuple
@@ -14,7 +15,7 @@ import subprocess
 
 # add runners directory to sys.path
 sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-from utils.common import get_image_base64, extract_code_pieces, build_client
+from utils.common import get_image_base64, extract_code_pieces, build_client, extra_chat_args, EFFORT_LADDER
 
 prompt = """You are the BlenderGymGenerator—a professional Blender code agent responsible for converting an initial 3D scene into a target scene and generating it based on a provided target image. You will receive: (1) initial Python code to set up the current scene; (2) initial images displaying the current scene; and (3) target images displaying the target scene. Your task is to modify the code to transform the initial scene into the target scene. Please output the complete modified code."""
 
@@ -107,6 +108,11 @@ def run_blendergym_task(task_config: Dict, args: argparse.Namespace) -> Tuple[st
     # Prepare output directories
     output_base = os.path.join(task_config['task_dir'], "baseline")
     os.makedirs(output_base, exist_ok=True)
+    if getattr(args, "skip_existing", False):
+        done_name = args.model.replace('-', '_').replace('.', '_')
+        if os.path.exists(os.path.join(output_base, done_name, "render1.png")):
+            print(f"{task_name}: already done, skipping")
+            return task_name, True, ""
     
     messages=[{"role": "system", "content": prompt}, {"role": "user", "content": [{"type": "text", "text": "Initial code: \n" + open(task_config['init_code_path']).read()}]}]
     
@@ -118,9 +124,24 @@ def run_blendergym_task(task_config: Dict, args: argparse.Namespace) -> Tuple[st
         messages[1]["content"].append({"type": "image_url", "image_url": {"url": get_image_base64(os.path.join(task_config['target_image_path'], image_path))}})
     
     client = build_client(args.model)
-    response = client.chat.completions.create(model=args.model, messages=messages)
-    
-    response_text = response.choices[0].message.content.strip()
+    response_text = None
+    chat_kwargs = extra_chat_args(args.model)
+    for attempt in range(5):
+        response = client.chat.completions.create(model=args.model, messages=messages, **chat_kwargs)
+        choice = response.choices[0]
+        if choice.message.content:
+            response_text = choice.message.content.strip()
+            break
+        print(f"{task_name}: empty response (finish_reason={choice.finish_reason}, usage={response.usage}, effort={chat_kwargs.get('reasoning_effort')}); retrying ({attempt + 1}/5)")
+        if choice.finish_reason == "length" and chat_kwargs.get("reasoning_effort") in EFFORT_LADDER:
+            chat_kwargs["reasoning_effort"] = EFFORT_LADDER[chat_kwargs["reasoning_effort"]]
+        else:
+            time.sleep(15)
+    if response_text is None:
+        raise RuntimeError(f"{task_name}: model returned no content after 5 attempts")
+    with open(os.path.join(output_base, f"{args.model.replace('-', '_').replace('.', '_')}_meta.json"), "w") as f:
+        json.dump({"reasoning_effort": chat_kwargs.get("reasoning_effort"), "finish_reason": choice.finish_reason,
+                   "usage": response.usage.model_dump() if response.usage else None}, f, indent=2)
     code_pieces = extract_code_pieces(response_text)
     output_name = args.model.replace('-', '_').replace('.', '_')
     
@@ -129,12 +150,16 @@ def run_blendergym_task(task_config: Dict, args: argparse.Namespace) -> Tuple[st
     print(f"Saving code to {os.path.join(output_base, f'{output_name}.py')}")
         
     cmd = [
-        "utils/third_party/infinigen/blender/blender",
+        args.blender_command,
         "--background", task_config['blender_file'],
         "--python", "data/blendergym/generator_script.py",
         "--", os.path.join(output_base, f"{output_name}.py"), os.path.join(output_base, f"{output_name}")
     ]
-    subprocess.run(cmd, check=True)
+    env = os.environ.copy()
+    if args.gpu_devices:
+        env["CUDA_VISIBLE_DEVICES"] = args.gpu_devices
+    env["AL_LIB_LOGLEVEL"] = "0"
+    subprocess.run(cmd, check=True, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     print(f"Running blender command: {cmd}")
     return task_name, True, ""
     
@@ -202,8 +227,11 @@ def main() -> None:
     # Task selection
     parser.add_argument("--task", choices=['all', 'blendshape', 'geometry', 'lighting', 'material', 'placement'], default='all', help="Specific task to run")
     parser.add_argument("--model", default="gpt-4o", help="OpenAI vision model to use")
+    parser.add_argument("--task-id", default=None, help="Specific task id to run (e.g., '1')")
     
     # Parallel execution parameters
+    parser.add_argument("--blender-command", default="utils/third_party/infinigen/blender/blender", help="Path to Blender executable")
+    parser.add_argument("--skip-existing", action="store_true", help="Skip tasks that already have a baseline render for this model")
     parser.add_argument("--max-workers", type=int, default=8, help="Maximum number of parallel workers")
     parser.add_argument("--sequential", action="store_true", help="Run tasks sequentially instead of in parallel")
     
@@ -228,6 +256,9 @@ def main() -> None:
     if args.task != 'all':
         tasks = [t for t in tasks if t["task_name"] == args.task]
         print(f"Filtered to {len(tasks)} tasks for task: {args.task}")
+    if args.task_id is not None:
+        tasks = [t for t in tasks if os.path.basename(t["task_dir"]) == f"{t['task_name']}{args.task_id}"]
+        print(f"Filtered to {len(tasks)} tasks for task id: {args.task_id}")
     
     if not tasks:
         print("No tasks match the specified filters!")

@@ -7,6 +7,7 @@ This script evaluates the quality of generated images against task descriptions 
 import argparse
 import base64
 import json
+import re
 import os
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -15,9 +16,14 @@ from openai import OpenAI
 from tqdm import tqdm
 
 sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-from utils._api_keys import OPENAI_API_KEY
+from utils.common import build_client
 
-client = OpenAI(api_key=OPENAI_API_KEY)
+_clients = {}
+
+def _judge_client(model_name: str) -> OpenAI:
+    if model_name not in _clients:
+        _clients[model_name] = build_client(model_name)
+    return _clients[model_name]
 
 # Task instance counts for different task types
 TASK_INSTANCE_COUNT_DICT = {
@@ -126,7 +132,7 @@ def evaluate_image_with_gpt(image_path: str, target_image_path: str, task_descri
         }]
              
         # Get response from GPT
-        response = client.chat.completions.create(model=model_name, messages=messages)
+        response = _judge_client(model_name).chat.completions.create(model=model_name, messages=messages)
         response_text = response.choices[0].message.content.strip()
         
         # Parse response
@@ -134,7 +140,9 @@ def evaluate_image_with_gpt(image_path: str, target_image_path: str, task_descri
             score, justification = response_text.split(".", 1)
             score = float(score.strip())
         except (ValueError, AttributeError):
-            score, justification = 0.0, response_text
+            m = re.search(r"(\d+(?:\.\d+)?)", response_text)
+            score = float(m.group(1)) if m else 0.0
+            justification = response_text
             
         return {
             "score": score,
