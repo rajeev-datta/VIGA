@@ -1,0 +1,54 @@
+diff --git a/infinigen/core/nodes/compatibility.py b/infinigen/core/nodes/compatibility.py
+index 9e9977c1..5f3ad810 100644
+--- a/infinigen/core/nodes/compatibility.py
++++ b/infinigen/core/nodes/compatibility.py
+@@ -208,11 +208,33 @@ def compat_capture_attribute(nw, orig_type, input_args, attrs, input_kwargs):
+     return node
+ 
+ 
++# Blender 3.x -> 4.x Principled BSDF socket renames (BlenderGym task scripts use the 3.x names)
++PRINCIPLED_RENAMES = OrderedDict({
++    "Subsurface": "Subsurface Weight",
++    "Specular": "Specular IOR Level",
++    "Sheen": "Sheen Weight",
++    "Clearcoat": "Coat Weight",
++    "Clearcoat Roughness": "Coat Roughness",
++    "Clearcoat Normal": "Coat Normal",
++    "Transmission": "Transmission Weight",
++    "Emission": "Emission Color",
++})
++# Sockets removed in 4.x, or whose type changed from float to color (a float value cannot be assigned)
++PRINCIPLED_DROPPED = ("Subsurface Color", "Transmission Roughness", "Subsurface IOR", "Subsurface Anisotropy")
++PRINCIPLED_FLOAT_TO_COLOR = ("Specular Tint", "Sheen Tint")
++
++
+ def compat_principled_bsdf(nw, orig_type, input_args, attrs, input_kwargs):
+     input_kwargs["Subsurface Scale"] = 1
+-    if "Subsurface Color" in input_kwargs:
+-        logger.warning(f"Subsurface Color no longer in use for {orig_type}")
+-        input_kwargs.pop("Subsurface Color")
++    for k in PRINCIPLED_DROPPED:
++        if k in input_kwargs:
++            logger.warning(f"{k} no longer in use for {orig_type}")
++            input_kwargs.pop(k)
++    for k in PRINCIPLED_FLOAT_TO_COLOR:
++        if k in input_kwargs and isinstance(input_kwargs[k], (int, float)):
++            v = float(input_kwargs[k])
++            input_kwargs[k] = (v, v, v, 1.0)
++    map_dict_keys(input_kwargs, PRINCIPLED_RENAMES)
+     return nw.new_node(
+         node_type=orig_type,
+         input_args=input_args,
+diff --git a/infinigen/core/util/color.py b/infinigen/core/util/color.py
+index 9866c2f4..d76502ab 100644
+--- a/infinigen/core/util/color.py
++++ b/infinigen/core/util/color.py
+@@ -63,3 +63,8 @@ def random_color_mapping(color_tuple, scene_seed, hue_stddev):
+     color_hash = int_hash((int(h * 1e3), scene_seed))
+     h = np.random.RandomState(color_hash).normal(h, hue_stddev) % 1.0
+     return colorsys.hsv_to_rgb(h, s, v) + (a,)
++
++
++def color_category(*args, **kwargs):
++    """Compatibility shim: BlenderGym task scripts import this name but never call it."""
++    raise NotImplementedError("color_category was removed from infinigen; see infinigen.assets.color")

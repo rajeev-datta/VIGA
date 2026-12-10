@@ -1,0 +1,830 @@
+{
+    "level1": {
+        "average_best_score": 4.0,
+        "num_instances": 9,
+        "best_scores": [
+            {
+                "best_round": "1",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "render1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera position, elevation, and framing closely match the target perspective.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle, alignment, and scene framing match the target precisely with consistent lighting and rendering quality.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera angle, distance, and perspective closely match the target reference.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle, framing, and alignment match the target image accurately.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "1",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "render1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle closely replicates the target perspective, with only minor differences in framing and distance.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle closely matches the target image, with only a minor discrepancy in framing distance.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera angle and framing closely match the target view, with only negligible differences in vertical placement and pitch.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera angle and framing closely align with the target, with only minor differences in framing elevation.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "1",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "render1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle closely matches the target, with only minor discrepancies in vertical elevation and tilt.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle, framing, and spatial layout match the target image very closely, with consistent perspective and object alignment.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The viewing angle and camera perspective match the target scene closely, with only minor differences in framing and distance.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera angle and framing are largely consistent with the target image, with only minor differences in vertical tilt and placement relative to the foreground furniture.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "3",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "render1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera position and viewing angle accurately match the target image, maintaining consistent alignment and framing of the table, chairs, and basketball.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle, framing, and perspective match the target reference almost identically, with consistent scene layout and visual rendering quality.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera viewpoint and viewing angle match the target composition accurately, maintaining the correct perspective of the table, chairs, and object layout.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera angle and perspective accurately match the target scene layout and object alignment.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "2",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "render1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera viewpoint and framing align closely with the target image, accurately matching the intended angle and perspective of the vehicle.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera angle and perspective closely match the target image, with the vehicle's orientation and framing accurately aligned.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera position, viewing angle, and distance closely align with the target reference.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera position and viewing angle match the target image accurately, maintaining proper perspective and alignment with the vehicle.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "5",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "render1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera position and viewing angle match the target image accurately, maintaining the intended perspective and spatial framing of the scene.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera position and viewing angle match the target perspective closely, maintaining consistent spatial layout and overall scene lighting.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera position and viewing angle match the target image accurately, maintaining identical framing, perspective, and spatial alignment across all scene elements.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera angle and perspective closely match the target image, with only a minor shift in framing and position.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "3",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "render1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle closely matches the target image, with only minor differences in framing and field of view.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera angle and position closely match the target reference, maintaining the correct perspective, room layout, and object framing.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera position and viewing angle closely match the target, with only minor differences in framing along the left foreground edge.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera viewpoint closely aligns with the target image, with minor discrepancies in the framing and position relative to the left foreground furniture.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "3",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "render1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera angle closely matches the target view, with minor differences in camera distance and elevation relative to the table and chair.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The generated camera angle closely matches the target's perspective and spatial layout, with only minor differences in height and field of view.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle closely aligns with the target perspective, capturing the same overall room framing and object layout with only minor elevation differences.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera position and viewing angle closely match the target scene, with only minor differences in pitch and framing.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "4",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "render1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera angle and perspective closely match the target reference, with near-identical alignment across the room layout and objects.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera viewing angle and position closely match the target reference, with accurate perspective on the room layout and furnishings.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera angle and perspective closely match the target scene layout and object positions, with only minor differences in framing.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The generated camera position aligns well with the target perspective, capturing the scene layout and object alignment accurately, though minor framing discrepancies remain.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            }
+        ]
+    },
+    "level2": {
+        "average_best_score": 3.8055555555555554,
+        "num_instances": 9,
+        "best_scores": [
+            {
+                "best_round": "2",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The basketball is accurately placed on the bedside table and the room lighting appropriately reflects the target setup.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The brightness is appropriately set and the basketball is placed accurately on the bedside stool matching the target configuration.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness matches the target environment well, and the basketball is accurately placed on the bedside table.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The basketball is accurately positioned on the bedside table and the room brightness appropriately matches the target scene.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "1",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The room brightness is well-matched and the basketball is accurately placed on the bedside table as intended.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The basketball is accurately placed on the small side table, and the room's overall brightness and lighting quality align well with the target reference.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness is appropriately set, and the basketball is accurately placed on the bedside table matching the target layout.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness is appropriately set and the basketball is accurately placed on the bedside table as shown in the target image.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "2",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The basketball is accurately placed on the bedside table and the room lighting appropriately reflects the target layout.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The room brightness matches the target well, and the basketball is accurately placed on the bedside table as instructed.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness is appropriately set and the basketball is correctly positioned on the bedside table matching the target layout.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness is adequately adjusted, and the basketball is accurately placed on the bedside table corresponding to the target layout.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "5",
+                "best_score": 3.25,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 3.0,
+                            "justification": "The character's belly size and overall posture align reasonably well with the target, and the room illumination matches the expected scene brightness.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 3.0,
+                            "justification": "The room lighting matches the target scene appropriately, and the character's enlarged belly and overall posture closely reflect the reference image.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness is well matched and the character's belly size and pose appropriately reflect the target image.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 3.0,
+                            "justification": "The room lighting matches the target ambient level well, and the character's belly has been scaled to an appropriately large size despite minor geometry distortions.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 3.25
+                    },
+                    "round_average": 3.25
+                }
+            },
+            {
+                "best_round": "4",
+                "best_score": 3.5,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The room illumination is well-matched, and the character's belly size and shape closely correspond to the target image.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 3.0,
+                            "justification": "The overall room brightness matches the reference reasonably well, but the character's belly lacks the roundness and full volume shown in the target image.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness is well-matched to the target, and the character's belly size and general posture accurately reflect the reference layout.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 3.0,
+                            "justification": "The room lighting is adjusted to be adequately bright, and the character's belly volume appropriately reflects the target appearance.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 3.5
+                    },
+                    "round_average": 3.5
+                }
+            },
+            {
+                "best_round": "3",
+                "best_score": 3.5,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The room lighting is adjusted reasonably well, and the character's belly size closely matches the proportions shown in the target image.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 3.0,
+                            "justification": "The room illumination generally captures the scene setup, and the character's enlarged torso aligns moderately well with the target, though rendering artifacts and blanket clipping slightly reduce quality.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness matches the target well, and the character's belly has been scaled to a comparable size and prominence within the scene layout.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 3.0,
+                            "justification": "The room brightness is adequately modified and the character's belly has been scaled up to reflect the target reference, though the geometry is somewhat distorted.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 3.5
+                    },
+                    "round_average": 3.5
+                }
+            },
+            {
+                "best_round": "3",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The tall cabinet is properly positioned on the left and the plant reflection is visible in the mirror as required.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The cabinet is placed appropriately and the plant is visible in the mirror reflection, matching the target scene layout well.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The tall cabinet is positioned properly and the plant is clearly visible in the mirror reflection, fulfilling the task requirements.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The tall cabinet is appropriately positioned and the reflection of the plant remains clearly visible in the mirror as required by the task.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "2",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The cabinet is appropriately positioned, and the reflection of the plant is clearly visible in the mirror matching the target layout.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The cabinet is appropriately placed and the plant reflection is visible in the mirror, matching the target layout well despite minor alignment shifts and noise.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The tall cabinet is properly positioned on the left and the plant's reflection is clearly visible in the mirror, matching the target scene layout accurately.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The tall cabinet is properly positioned and the plant is visible in the mirror reflection, aligning closely with the target layout with only minor differences in plant elevation.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "3",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The cabinet is appropriately positioned and the reflected plant is visible in the mirror as required, with only minor discrepancies in exact placement.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The cabinet is appropriately placed and the reflected plant is visible in the mirror, aligning well with the target layout and task objectives.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The cabinet is appropriately positioned and the plant is visible within the mirror reflection according to the task requirements.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The cabinet is correctly placed beside the sink, and the plant is clearly visible in the mirror reflection matching the target scene layout.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            }
+        ]
+    },
+    "level3": {
+        "average_best_score": 3.6666666666666665,
+        "num_instances": 9,
+        "best_scores": [
+            {
+                "best_round": "1",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The basketball is appropriately placed on the bedside table and the room lighting is adjusted, though the camera framing is closer than the target view.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The basketball is properly positioned on the small bedside table, and the camera angle and room lighting align well with the target reference despite some rendering noise.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The basketball is accurately placed on the bedside table and the camera angle adequately captures the required objects, closely matching the target layout.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The basketball is accurately positioned on the bedside table and the camera angle adequately frames the target object, though the overall view remains slightly more cropped than the reference.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "3",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The room brightness, camera perspective, and placement of the basketball on the small nightstand closely match the target reference.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera angle and basketball placement match the target scene accurately, with adequate overall brightness and scene composition.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness, camera viewpoint, and basketball placement on the small bedside table closely align with the target scene.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The brightness and camera angle are adjusted appropriately, and the basketball is correctly positioned on the small side table matching the target layout.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "4",
+                "best_score": 3.75,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The tall cabinet is properly positioned and the plant is clearly visible in the mirror reflection, matching the target layout and camera angle well.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The cabinet is positioned correctly, the camera angle closely matches the target, and the reflected plant is clearly visible in the mirror.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The cabinet and plant are correctly positioned matching the target scene, allowing the plant to be clearly observed in the mirror reflection with proper camera alignment.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 3.0,
+                            "justification": "The cabinet is appropriately placed and the plant reflection is visible in the mirror, closely matching the overall layout and viewpoint of the target reference.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 3.75
+                    },
+                    "round_average": 3.75
+                }
+            },
+            {
+                "best_round": "5",
+                "best_score": 3.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 3.0,
+                            "justification": "The cabinet is placed on the left and the plant reflection is visible, though other elements like the toilet position and camera angle deviate noticeably from the target layout.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 3.0,
+                            "justification": "The tall cabinet is positioned on the left and the plant reflection is visible in the mirror, but the toilet is misplaced and the camera view deviates from the reference layout.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 3.0,
+                            "justification": "The plant is visible in the mirror reflection and the tall cabinet is placed on the left, though the toilet is misplaced to the far wall instead of the foreground.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 3.0,
+                            "justification": "The tall cabinet is placed and the plant is visible in the mirror reflection, but the overall layout deviates noticeably from the target with the toilet shifted across the room.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 3.0
+                    },
+                    "round_average": 3.0
+                }
+            },
+            {
+                "best_round": "4",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera angle properly captures the bedroom layout, the room lighting is appropriately adjusted, and the basketball is placed accurately on the small bedside table as seen in the target reference.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The camera angle captures the scene accurately, with the basketball positioned properly on the bedside table and the room lighting adjusted to match the target layout.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera angle and room lighting closely match the target, and the basketball is correctly positioned on the bedside table.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness, camera viewpoint, and basketball placement on the bedside table closely match the target reference.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            },
+            {
+                "best_round": "1",
+                "best_score": 3.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 3.0,
+                            "justification": "The camera angle properly focuses on the character and the belly shape reasonably reflects the target, though lighting adjustments and character clothing alignment remain somewhat incomplete.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 3.0,
+                            "justification": "The camera angle is appropriately placed to view the character's enlarged belly, matching the target geometry reasonably well, though the lighting contains noticeable noise and differs in angle.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 3.0,
+                            "justification": "The camera angle is adjusted to clearly view the character and the belly modification matches the intended proportions, though the view angle is steeper than the target and the lighting distribution differs slightly.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 3.0,
+                            "justification": "The character's belly size is prominently adjusted and visible, but the room brightness and camera angle do not fully align with the target view.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 3.0
+                    },
+                    "round_average": 3.0
+                }
+            },
+            {
+                "best_round": "7",
+                "best_score": 3.75,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The room lighting and camera angle match the reference well, and the character's belly size has been appropriately adjusted.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 3.0,
+                            "justification": "The room brightness and camera angle are adjusted appropriately to view the character, whose belly size reasonably aligns with the target despite some rendering noise and minor mesh artifacts.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The camera angle properly frames the bed, the room brightness matches the intended level, and the character's belly size is adjusted consistent with the target.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness is well-adjusted, the camera angle clearly frames the character, and the belly size closely reflects the target reference.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 3.75
+                    },
+                    "round_average": 3.75
+                }
+            },
+            {
+                "best_round": "7",
+                "best_score": 3.5,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The camera angle and overall room lighting closely match the target, and the character's belly is visibly enlarged to match the reference layout.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 3.0,
+                            "justification": "The camera framing and room illumination align well with the target, while the character's belly size is moderately adjusted to match the reference.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 3.0,
+                            "justification": "The camera perspective and overall room layout match the target reference well, with the character's belly clearly visible and appropriately scaled, though the lighting remains slightly harsher.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The room brightness and camera perspective match the target well, and the character's belly size has been adjusted to be visibly enlarged.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 3.5
+                    },
+                    "round_average": 3.5
+                }
+            },
+            {
+                "best_round": "4",
+                "best_score": 4.0,
+                "best_round_scores": {
+                    "visprompt1": {
+                        "task_completion": {
+                            "score": 4.0,
+                            "justification": "The cabinet and plant are appropriately positioned with the plant visible in the mirror reflection, though the camera viewpoint is noticeably pulled back compared to the target.",
+                            "criteria": "task_completion"
+                        },
+                        "visual_quality": {
+                            "score": 4.0,
+                            "justification": "The cabinet is placed on the left wall, allowing the plant reflection to be visible in the mirror, and the camera viewpoint captures the intended scene layout well.",
+                            "criteria": "visual_quality"
+                        },
+                        "spatial_accuracy": {
+                            "score": 4.0,
+                            "justification": "The cabinet and plant are well-positioned with the plant visible in the mirror reflection, closely matching the target layout and camera angle.",
+                            "criteria": "spatial_accuracy"
+                        },
+                        "detail_accuracy": {
+                            "score": 4.0,
+                            "justification": "The cabinet is placed beside the sink and the plant is clearly visible in the mirror reflection, matching the target layout well despite minor model and prop differences.",
+                            "criteria": "detail_accuracy"
+                        },
+                        "average_score": 4.0
+                    },
+                    "round_average": 4.0
+                }
+            }
+        ]
+    }
+}

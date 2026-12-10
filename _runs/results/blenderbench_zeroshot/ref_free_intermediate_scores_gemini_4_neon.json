@@ -1,0 +1,748 @@
+{
+    "level1": {
+        "instance_details": {
+            "level1/camera1": {
+                "render1": {
+                    "task_completion": {
+                        "score": 4.0,
+                        "justification": "The camera angle, elevation, and framing closely match the target image with almost no perceptible deviation.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 4.0,
+                        "justification": "The camera angle and framing match the target image accurately, maintaining identical perspective and subject placement.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The camera viewing angle and framing match the target image accurately with proper alignment and subject perspective.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 4.0,
+                        "justification": "The camera position and viewing angle match the target image accurately with only minimal framing discrepancies.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 4.0
+                },
+                "round_average": 4.0,
+                "average_score": 4.0
+            },
+            "level1/camera7": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The camera elevation is noticeably higher and tilted downward compared to the target view, though the orientation towards the scene elements is generally aligned.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 3.0,
+                        "justification": "The camera orientation generally matches the target perspective, though it is placed slightly further back and higher, capturing the ceiling light and extra foreground elements on the left.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 3.0,
+                        "justification": "The camera orientation closely matches the target viewpoint, though the generated view is positioned slightly higher and further back, capturing more of the ceiling and left foreground wall.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 3.0,
+                        "justification": "The camera orientation and general position closely match the scene, though the viewpoint in the generated image is slightly higher and positioned further back than the target.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.75
+                },
+                "round_average": 2.75,
+                "average_score": 2.75
+            },
+            "level1/camera5": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The generated camera position is placed much too close to the window, missing the wide perspective and overall room layout shown in the target image.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 2.0,
+                        "justification": "The generated camera position is cropped too closely to the window and upper wall, failing to match the wide viewing angle and overall perspective of the target image.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera position is zoomed in too closely on the window area, failing to replicate the wide, full-room viewing angle of the target image.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera position is placed much too close to the window and desk, resulting in a tight, downward-angled crop rather than the wide room view seen in the target.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.0
+                },
+                "round_average": 2.0,
+                "average_score": 2.0
+            },
+            "level1/camera8": {
+                "render1": {
+                    "task_completion": {
+                        "score": 3.0,
+                        "justification": "The camera orientation is generally aligned with the target, but the elevation is slightly too low, cutting off the table legs visible in the reference.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 3.0,
+                        "justification": "The camera orientation is aligned straight-on, but the elevation and distance differ slightly, cutting off the lower frame visible in the target.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 3.0,
+                        "justification": "The camera view approximates the alignment but is positioned slightly too low and close, cutting off the table legs visible in the target.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 3.0,
+                        "justification": "The viewing angle is roughly aligned, but the camera is positioned too low and close, cutting off the table's black frame and legs seen in the target.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 3.0
+                },
+                "round_average": 3.0,
+                "average_score": 3.0
+            },
+            "level1/camera6": {
+                "render1": {
+                    "task_completion": {
+                        "score": 4.0,
+                        "justification": "The camera angle and perspective match the target image accurately, maintaining proper alignment with the table, chairs, and basketball.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 4.0,
+                        "justification": "The camera position and viewing angle match the target image accurately, maintaining proper perspective, layout, and rendering quality.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The camera viewing angle, framing, and object alignments closely replicate the target image.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 4.0,
+                        "justification": "The camera angle, elevation, and framing closely match the target view, accurately aligning the table and chair geometry.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 4.0
+                },
+                "round_average": 4.0,
+                "average_score": 4.0
+            },
+            "level1/camera4": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The camera position is significantly further back and rotated, missing the close foreground perspective and viewing angle seen in the target image.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 2.0,
+                        "justification": "The camera position is placed too far back and fails to capture the foreground desk and lamp, resulting in a noticeably different viewpoint and scene framing.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera position differs significantly from the target, omitting the prominent foreground desk and lamp while viewing the bed from a more distant, shifted perspective.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera position and viewing angle differ significantly from the target, omitting the prominent foreground desk and viewing the bed from a different perspective.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.0
+                },
+                "round_average": 2.0,
+                "average_score": 2.0
+            },
+            "level1/camera2": {
+                "render1": {
+                    "task_completion": {
+                        "score": 4.0,
+                        "justification": "The camera angle and position closely match the target reference with only minimal perspective deviations.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 4.0,
+                        "justification": "The camera angle, perspective, and distance closely match the target reference with consistent alignment across the vehicle.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The camera viewing angle, distance, and perspective closely match the target reference with negligible deviation.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 4.0,
+                        "justification": "The camera viewing angle closely matches the target image, with the car's perspective, orientation, and framing accurately aligned.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 4.0
+                },
+                "round_average": 4.0,
+                "average_score": 4.0
+            },
+            "level1/camera3": {
+                "render1": {
+                    "task_completion": {
+                        "score": 3.0,
+                        "justification": "The camera position is approximately aligned with the target, but it lacks the slight tilt and perspective angle present in the reference view.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 3.0,
+                        "justification": "The camera orientation is broadly aligned with the target's perspective, though the height and distance are slightly offset, omitting the foreground element seen in the target view.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The camera viewing angle closely matches the target, maintaining consistent perspective and spatial layout, though the vertical framing is slightly lower.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 3.0,
+                        "justification": "The camera orientation captures the scene from a similar perspective, though the generated view is tilted slightly higher and positioned at a different height compared to the target image.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 3.25
+                },
+                "round_average": 3.25,
+                "average_score": 3.25
+            },
+            "level1/camera9": {
+                "render1": {
+                    "task_completion": {
+                        "score": 4.0,
+                        "justification": "The camera angle matches the target image closely, with only minor differences in height and framing.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 4.0,
+                        "justification": "The camera position and viewing angle closely match the target, with only minor differences in framing and elevation.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The camera angle and framing closely align with the target image, with only minor discrepancies in camera height and distance.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 4.0,
+                        "justification": "The camera angle and position closely match the target, with only minor differences in framing and distance relative to the corner.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 4.0
+                },
+                "round_average": 4.0,
+                "average_score": 4.0
+            }
+        },
+        "best_scores": [
+            4.0,
+            2.75,
+            2.0,
+            3.0,
+            4.0,
+            2.0,
+            4.0,
+            3.25,
+            4.0
+        ]
+    },
+    "level2": {
+        "instance_details": {
+            "level2/attribute7": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The tall cabinet is placed on the incorrect side of the mirror compared to the target layout, although a plant reflection is partially visible.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 2.0,
+                        "justification": "The tall cabinet is placed on the opposite side of the mirror compared to the target, although a plant is visible in the mirror reflection.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The tall cabinet is placed on the right side of the mirror instead of the left, although the plant reflection remains visible.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The tall cabinet is placed on the right side of the mirror rather than the left position shown in the reference, although a plant is visible in the mirror.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.0
+                },
+                "round_average": 2.0,
+                "average_score": 2.0
+            },
+            "level2/attribute1": {
+                "render1": {
+                    "task_completion": {
+                        "score": 3.0,
+                        "justification": "The room brightness is moderately well-lit and the character's belly has been enlarged to match the target proportions fairly well.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 3.0,
+                        "justification": "The character's belly has been successfully enlarged to match the target, but the room brightness remains noticeably dimmer and cooler than the reference, with noticeable rendering noise throughout the scene.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 3.0,
+                        "justification": "The character's belly size matches the target reference well, but the room brightness is noticeably darker and less evenly lit than intended.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 3.0,
+                        "justification": "The room lighting captures the general ambient intent, and the character's belly size is adjusted to match the proportion in the target reference reasonably well.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 3.0
+                },
+                "round_average": 3.0,
+                "average_score": 3.0
+            },
+            "level2/attribute4": {
+                "render1": {
+                    "task_completion": {
+                        "score": 4.0,
+                        "justification": "The basketball is accurately positioned on the bedside table and the room lighting appropriately reflects the target scene.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 4.0,
+                        "justification": "The brightness is well-adjusted and the basketball is accurately placed on the bedside table corresponding to the target image layout.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The basketball is accurately placed on the bedside table to match the target reference, and the overall room illumination is well adjusted.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 4.0,
+                        "justification": "The basketball is accurately positioned on the side table beside the bed, and the room lighting appropriately illuminates the scene matching the target layout.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 4.0
+                },
+                "round_average": 4.0,
+                "average_score": 4.0
+            },
+            "level2/attribute5": {
+                "render1": {
+                    "task_completion": {
+                        "score": 4.0,
+                        "justification": "The basketball is correctly positioned on the bedside table and the room lighting appropriately reflects the target layout.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 3.0,
+                        "justification": "The basketball is accurately placed on the bedside table and the room lighting is appropriately bright, matching the overall spatial layout of the target.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The room brightness is well-adjusted and the basketball is accurately placed on the bedside table consistent with the target reference.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 4.0,
+                        "justification": "The basketball is accurately placed on the nightstand matching the target layout, and the overall room lighting has been sufficiently brightened.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 3.75
+                },
+                "round_average": 3.75,
+                "average_score": 3.75
+            },
+            "level2/attribute3": {
+                "render1": {
+                    "task_completion": {
+                        "score": 3.0,
+                        "justification": "The character's belly size has been increased to match the target reference, and the overall room lighting appropriately illuminates the scene layout.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 4.0,
+                        "justification": "The room brightness is well-adjusted and the character's belly has been scaled to match the target proportions closely, with consistent room layout and lighting.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 3.0,
+                        "justification": "The overall room brightness and layout correspond well to the target, and the character's belly is adjusted to a prominent size matching the target reference.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 3.0,
+                        "justification": "The room illumination has been adjusted reasonably well, and the character's belly size and shape reflect the intended proportions seen in the target image.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 3.25
+                },
+                "round_average": 3.25,
+                "average_score": 3.25
+            },
+            "level2/attribute6": {
+                "render1": {
+                    "task_completion": {
+                        "score": 4.0,
+                        "justification": "The basketball is accurately positioned on the bedside table and the room lighting appropriately reflects the scene layout.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 4.0,
+                        "justification": "The room brightness is well adjusted, and the basketball is correctly positioned on the bedside table matching the target layout.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The room brightness is well-lit and the basketball is accurately placed on the bedside table matching the target layout.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 4.0,
+                        "justification": "The brightness of the room is appropriately balanced and the basketball is accurately placed on the small side table matching the target layout.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 4.0
+                },
+                "round_average": 4.0,
+                "average_score": 4.0
+            },
+            "level2/attribute2": {
+                "render1": {
+                    "task_completion": {
+                        "score": 3.0,
+                        "justification": "The belly size has been adjusted to match the target reference, and the overall room lighting has been brightened appropriately.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 3.0,
+                        "justification": "The character's belly size is adjusted to match the target reference and room brightness is suitably illuminated, though the scene displays visible noise and minor clothing artifacts.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 3.0,
+                        "justification": "The character's belly size has been enlarged to match the target reference, and the overall room brightness and spatial arrangement correspond well to the scene layout.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 3.0,
+                        "justification": "The character's belly is adjusted to a prominent size matching the target, while the room brightness is increased but slightly overexposed compared to the reference lighting.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 3.0
+                },
+                "round_average": 3.0,
+                "average_score": 3.0
+            },
+            "level2/attribute8": {
+                "render1": {
+                    "task_completion": {
+                        "score": 3.0,
+                        "justification": "The tall cabinet is placed near the sink, but the plant reflected in the mirror does not match the target placement and orientation.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 3.0,
+                        "justification": "The cabinet is placed to allow the plant to be seen in the mirror reflection, matching the overall spatial requirements despite minor placement shifts and rendering noise.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 3.0,
+                        "justification": "The cabinet is placed near the intended location, but the plant's placement and reflection do not accurately match the target scene configuration.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 3.0,
+                        "justification": "The cabinet is reasonably positioned and a plant reflection is visible in the mirror, though minor discrepancies remain in the plant's placement and scene layout compared to the target.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 3.0
+                },
+                "round_average": 3.0,
+                "average_score": 3.0
+            },
+            "level2/attribute9": {
+                "render1": {
+                    "task_completion": {
+                        "score": 3.0,
+                        "justification": "The plant is visible in the mirror reflection, though the tall cabinet is positioned further to the right along the mirror compared to the target layout.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 4.0,
+                        "justification": "The cabinet is positioned appropriately on the left, and the reflected plant is clearly visible in the mirror as required.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The tall cabinet is positioned correctly along the left wall, and the plant reflection is clearly visible within the mirror frame, matching the spatial requirements of the task.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 3.0,
+                        "justification": "The plant is visible in the mirror reflection as required, though the cabinet and fixture placements deviate slightly from the target layout.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 3.5
+                },
+                "round_average": 3.5,
+                "average_score": 3.5
+            }
+        },
+        "best_scores": [
+            2.0,
+            3.0,
+            4.0,
+            3.75,
+            3.25,
+            4.0,
+            3.0,
+            3.0,
+            3.5
+        ]
+    },
+    "level3": {
+        "instance_details": {
+            "level3/attribute2": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The camera view is completely obstructed, failing to show the bed, character, or room adjustments.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 2.0,
+                        "justification": "The camera view is heavily obstructed by a dark surface, preventing the character and bed from being visible as required by the task.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera view is heavily obstructed by foreground geometry, completely blocking the character, bed, and intended modifications.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera view is almost entirely obstructed, preventing visibility of the character and belly modifications.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.0
+                },
+                "round_average": 2.0,
+                "average_score": 2.0
+            },
+            "level3/attribute1": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The generated image is completely dark and fails to show the room, character, or required adjustments to brightness and belly size.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 2.0,
+                        "justification": "The generated image is completely dark and unrendered, failing to capture the room layout, character, and required lighting adjustments.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The generated image is almost completely dark, failing to adjust room lighting or show the required character and scene elements.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The generated image is almost completely dark, failing to adjust the room lighting, camera view, or character appearance as instructed.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.0
+                },
+                "round_average": 2.0,
+                "average_score": 2.0
+            },
+            "level3/attribute5": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The basketball is placed on the rug instead of on the small bedside table, and the camera angle differs noticeably from the target layout.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 2.0,
+                        "justification": "The basketball is placed on the rug rather than on the bedside table as seen in the target, and the camera viewpoint is significantly lower than intended.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera viewpoint is at a much lower angle than the target, and the basketball is placed on the rug instead of atop the bedside table as shown in the reference.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera angle remains too low rather than matching the elevated view, and the basketball is placed on the rug instead of atop the bedside table as shown in the target.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.0
+                },
+                "round_average": 2.0,
+                "average_score": 2.0
+            },
+            "level3/attribute3": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The camera angle is severely misaligned, cutting off the character entirely and preventing verification of the belly size or room lighting adjustments.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 2.0,
+                        "justification": "The camera angle is severely distorted and misplaced outside a window frame, leaving the character and their belly mostly obscured and preventing proper task completion.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera angle is severely misaligned and skewed, failing to show the character or allow evaluation of the belly and overall room layout.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera angle is severely misaligned and cuts off the character, preventing proper adjustment and visibility of the target object, while lighting remains inconsistent.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.0
+                },
+                "round_average": 2.0,
+                "average_score": 2.0
+            },
+            "level3/attribute8": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The camera view is completely blocked and failed to capture the required scene layout, cabinet, or plant.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 2.0,
+                        "justification": "The camera angle fails completely to capture the scene, leaving the objects, layout, and task objectives entirely invisible.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera is severely mispositioned against a dark surface, failing to capture the intended scene, cabinet, or plant.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The generated image shows an extreme close-up of dark tiles with no visible scene layout, cabinet, or plant reflection as required by the task.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.0
+                },
+                "round_average": 2.0,
+                "average_score": 2.0
+            },
+            "level3/attribute9": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "While the cabinet is placed on the left and a plant reflection is visible in the mirror, the camera viewpoint and object placements deviate significantly from the target configuration.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 3.0,
+                        "justification": "The plant is reflected in the mirror as targeted, but the camera viewpoint deviates and foreground fixtures like the sink and toilet are omitted.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The plant is reflected in the mirror, but the camera viewpoint deviates significantly from the target, omitting the foreground fixtures and misaligning the cabinet placement.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The tall cabinet and foreground fixtures are missing or improperly configured, though a reflected plant is partially visible in the mirror.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.25
+                },
+                "round_average": 2.25,
+                "average_score": 2.25
+            },
+            "level3/attribute7": {
+                "render1": {
+                    "task_completion": {
+                        "score": 2.0,
+                        "justification": "The tall cabinet is placed near the intended location, but the plant is not positioned correctly to appear in the mirror reflection as required.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 2.0,
+                        "justification": "The camera view is heavily obstructed and misaligned, failing to show the plant reflected in the mirror as required by the task.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 2.0,
+                        "justification": "The plant is not visible in the mirror reflection, and the camera viewpoint and foreground layout differ significantly from the target.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 2.0,
+                        "justification": "The camera is heavily obstructed by a foreground wall, obscuring the cabinet, and the plant reflection is not visible in the mirror as required by the task.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 2.0
+                },
+                "round_average": 2.0,
+                "average_score": 2.0
+            },
+            "level3/attribute6": {
+                "render1": {
+                    "task_completion": {
+                        "score": 4.0,
+                        "justification": "The camera perspective matches the target well, the overall room illumination is appropriate, and the basketball is accurately placed on the bedside table.",
+                        "criteria": "task_completion"
+                    },
+                    "visual_quality": {
+                        "score": 4.0,
+                        "justification": "The basketball is properly positioned on the bedside table, and the camera angle and room lighting adequately capture the intended scene layout.",
+                        "criteria": "visual_quality"
+                    },
+                    "spatial_accuracy": {
+                        "score": 4.0,
+                        "justification": "The room brightness, camera perspective, and placement of the basketball on the bedside table match the target configuration well.",
+                        "criteria": "spatial_accuracy"
+                    },
+                    "detail_accuracy": {
+                        "score": 4.0,
+                        "justification": "The room brightness is adequately adjusted, and the basketball is accurately placed on the bedside table with the required camera view.",
+                        "criteria": "detail_accuracy"
+                    },
+                    "average_score": 4.0
+                },
+                "round_average": 4.0,
+                "average_score": 4.0
+            }
+        },
+        "best_scores": [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.25,
+            2.0,
+            4.0
+        ]
+    }
+}

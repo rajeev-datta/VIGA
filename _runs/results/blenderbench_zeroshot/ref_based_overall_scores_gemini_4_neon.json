@@ -1,0 +1,17 @@
+{
+    "level1": {
+        "best_n_clip": 0.04349351591534085,
+        "best_pl": 0.037527271494683295,
+        "num_instances": 9
+    },
+    "level2": {
+        "best_n_clip": 0.01202192571428087,
+        "best_pl": 0.008365292645369967,
+        "num_instances": 9
+    },
+    "level3": {
+        "best_n_clip": 0.19442809373140335,
+        "best_pl": 0.1779569050995633,
+        "num_instances": 8
+    }
+}

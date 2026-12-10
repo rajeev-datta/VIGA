@@ -41,3 +41,6 @@ MODULARIZATION_PLAN.md
 
 # Unused assets
 docs/images/art.png
+# neon eval layer
+!_runs/results/**/*.json
+_runs/logs/

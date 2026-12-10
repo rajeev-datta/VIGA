@@ -1,0 +1,185 @@
+{
+    "level1": {
+        "best_n_clip": 0.0029644502533806693,
+        "best_pl": 0.003214328659750107,
+        "num_instances": 9,
+        "per_round": {
+            "1": {
+                "avg_n_clip": 0.060751881864335805,
+                "avg_pl": 0.05776390223763883,
+                "num_instances": 9,
+                "num_penalized": 0
+            },
+            "2": {
+                "avg_n_clip": 0.04644056409597397,
+                "avg_pl": 0.048697907477617264,
+                "num_instances": 8,
+                "num_penalized": 0
+            },
+            "3": {
+                "avg_n_clip": 0.09372366219758987,
+                "avg_pl": 0.07769413833739236,
+                "num_instances": 8,
+                "num_penalized": 0
+            },
+            "4": {
+                "avg_n_clip": 0.01550149917602539,
+                "avg_pl": 0.017551253433339298,
+                "num_instances": 8,
+                "num_penalized": 0
+            },
+            "5": {
+                "avg_n_clip": 0.011646486818790436,
+                "avg_pl": 0.014548022452800069,
+                "num_instances": 8,
+                "num_penalized": 0
+            },
+            "6": {
+                "avg_n_clip": 0.014338445663452149,
+                "avg_pl": 0.0125972636975348,
+                "num_instances": 5,
+                "num_penalized": 0
+            },
+            "7": {
+                "avg_n_clip": 0.00651155412197113,
+                "avg_pl": 0.006798181333579123,
+                "num_instances": 4,
+                "num_penalized": 0
+            },
+            "8": {
+                "avg_n_clip": 0.008867581685384115,
+                "avg_pl": 0.006545202806591988,
+                "num_instances": 3,
+                "num_penalized": 0
+            },
+            "9": {
+                "avg_n_clip": 0.003219813108444214,
+                "avg_pl": 0.0025139880599454045,
+                "num_instances": 2,
+                "num_penalized": 0
+            }
+        }
+    },
+    "level2": {
+        "best_n_clip": 0.005898561742570665,
+        "best_pl": 0.0031287375798759363,
+        "num_instances": 9,
+        "per_round": {
+            "1": {
+                "avg_n_clip": 0.014595713880327012,
+                "avg_pl": 0.005183124397363927,
+                "num_instances": 9,
+                "num_penalized": 0
+            },
+            "2": {
+                "avg_n_clip": 0.019864393605126276,
+                "avg_pl": 0.008798004981751243,
+                "num_instances": 9,
+                "num_penalized": 0
+            },
+            "3": {
+                "avg_n_clip": 0.012210706869761149,
+                "avg_pl": 0.005044635081301547,
+                "num_instances": 9,
+                "num_penalized": 0
+            },
+            "4": {
+                "avg_n_clip": 0.011050067842006683,
+                "avg_pl": 0.004019103682367131,
+                "num_instances": 8,
+                "num_penalized": 0
+            },
+            "5": {
+                "avg_n_clip": 0.007461736599604289,
+                "avg_pl": 0.0021757974075929574,
+                "num_instances": 6,
+                "num_penalized": 0
+            },
+            "6": {
+                "avg_n_clip": 0.0053529500961303714,
+                "avg_pl": 0.0022631405619904397,
+                "num_instances": 5,
+                "num_penalized": 0
+            },
+            "7": {
+                "avg_n_clip": 0.004458189010620117,
+                "avg_pl": 0.0029317207324008145,
+                "num_instances": 3,
+                "num_penalized": 0
+            },
+            "8": {
+                "avg_n_clip": 0.0030428171157836914,
+                "avg_pl": 0.0030367758590728045,
+                "num_instances": 2,
+                "num_penalized": 0
+            },
+            "9": {
+                "avg_n_clip": 0.0030483007431030273,
+                "avg_pl": 0.0032640218269079924,
+                "num_instances": 1,
+                "num_penalized": 0
+            }
+        }
+    },
+    "level3": {
+        "best_n_clip": 0.02143806219100952,
+        "best_pl": 0.023807321364680927,
+        "num_instances": 9,
+        "per_round": {
+            "1": {
+                "avg_n_clip": 0.06489545106887817,
+                "avg_pl": 0.05775024617711703,
+                "num_instances": 9,
+                "num_penalized": 0
+            },
+            "2": {
+                "avg_n_clip": 0.045711914698282875,
+                "avg_pl": 0.041608653134769864,
+                "num_instances": 9,
+                "num_penalized": 0
+            },
+            "3": {
+                "avg_n_clip": 0.036392920547061496,
+                "avg_pl": 0.03301041614678171,
+                "num_instances": 9,
+                "num_penalized": 0
+            },
+            "4": {
+                "avg_n_clip": 0.038082394335005015,
+                "avg_pl": 0.03512501551045312,
+                "num_instances": 9,
+                "num_penalized": 0
+            },
+            "5": {
+                "avg_n_clip": 0.049422224362691246,
+                "avg_pl": 0.04227480333712366,
+                "num_instances": 9,
+                "num_penalized": 0
+            },
+            "6": {
+                "avg_n_clip": 0.036304935812950134,
+                "avg_pl": 0.02821204427164048,
+                "num_instances": 8,
+                "num_penalized": 0
+            },
+            "7": {
+                "avg_n_clip": 0.03323619564374288,
+                "avg_pl": 0.02596786494056384,
+                "num_instances": 6,
+                "num_penalized": 0
+            },
+            "8": {
+                "avg_n_clip": 0.02745952606201172,
+                "avg_pl": 0.0263650581240654,
+                "num_instances": 5,
+                "num_penalized": 0
+            },
+            "9": {
+                "avg_n_clip": 0.03195679187774658,
+                "avg_pl": 0.023929451126605272,
+                "num_instances": 4,
+                "num_penalized": 0
+            }
+        }
+    }
+}

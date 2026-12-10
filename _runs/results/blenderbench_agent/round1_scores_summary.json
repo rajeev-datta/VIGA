@@ -1,0 +1,36 @@
+{
+    "per_instance_round1": {
+        "level1/camera8": 4.0,
+        "level1/camera1": 4.0,
+        "level1/camera9": 4.0,
+        "level1/camera6": 3.0,
+        "level1/camera2": 2.75,
+        "level1/camera4": 2.0,
+        "level1/camera5": 2.0,
+        "level1/camera7": 2.0,
+        "level1/camera3": 2.25,
+        "level2/attribute5": 3.75,
+        "level2/attribute6": 4.0,
+        "level2/attribute4": 2.0,
+        "level2/attribute2": 3.0,
+        "level2/attribute3": 3.25,
+        "level2/attribute1": 3.0,
+        "level2/attribute7": 3.5,
+        "level2/attribute9": 3.75,
+        "level2/attribute8": 3.0,
+        "level3/attribute4": 4.0,
+        "level3/attribute6": 2.0,
+        "level3/attribute7": 3.0,
+        "level3/attribute8": 2.0,
+        "level3/attribute5": 3.5,
+        "level3/attribute1": 3.0,
+        "level3/attribute2": 2.25,
+        "level3/attribute3": 2.75,
+        "level3/attribute9": 2.0
+    },
+    "per_level_average_round1": {
+        "level1": 2.888888888888889,
+        "level2": 3.25,
+        "level3": 2.7222222222222223
+    }
+}

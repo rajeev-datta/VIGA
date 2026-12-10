@@ -1,0 +1,14 @@
+{
+    "level1": {
+        "average_best_score": 3.2222222222222223,
+        "num_instances": 9
+    },
+    "level2": {
+        "average_best_score": 3.2777777777777777,
+        "num_instances": 9
+    },
+    "level3": {
+        "average_best_score": 2.28125,
+        "num_instances": 8
+    }
+}
